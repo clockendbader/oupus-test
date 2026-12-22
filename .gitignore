@@ -1,0 +1,6 @@
+library/
+*.blend
+*.blend1
+__pycache__/
+.DS_Store
+film_frames/
